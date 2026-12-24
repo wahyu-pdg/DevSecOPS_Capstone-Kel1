@@ -1,0 +1,14 @@
+# Default reviewer (DevOps Lead)
+* @mufidaxelsen
+
+# Pembagian folder sesuai role
+/.github/       @mufidaxelsen
+/docker/        @Avicennazakiy
+/terraform/     @Avicennazakiy @keyowww
+/k8s/           @Avicennazakiy @keyowww
+/app/backend/   @wahyu-pdg
+/app/frontend/  @rahelsiburian26-cpu
+/tests/         @rahelsiburian26-cpu
+/policy/        @keyowww
+/monitoring/    @Maulana-saputra-20
+/docs/          @ fhrialfaa
